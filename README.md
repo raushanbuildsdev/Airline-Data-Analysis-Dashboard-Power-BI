@@ -59,5 +59,7 @@ A pie chart showing the contribution of each airline to the total number of flig
 - Ticket prices show variations depending on the number of days remaining before departure.
 - Fare differences can be observed across different routes and travel timings.
 - Vistara accounts for the largest share of flights in the analyzed dataset.
+  
+- https://github.com/raushanbuildsdev/Airline-Data-Analysis-Dashboard-Power-BI/blob/main/Airline_analytics.jpg
 
 
